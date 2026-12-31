@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: fa1fd45f9f11e0b48a17532fbda81de3
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 32
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - monogram
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 3d1f033b2ab36304891814198ecd1539, type: 3}
+  - {fileID: 12800000, guid: 39948253cbda37949bfdc155f6d71566, type: 3}
+  customCharacters: 
+  fontRenderingMode: 2
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
