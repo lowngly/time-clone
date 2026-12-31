@@ -1,0 +1,2791 @@
+{
+  "format_version": 1,
+  "name": "TimeClone_SFX_Master",
+  "sample_rate": 44100,
+  "bit_depth": "Int24",
+  "frame_rate": "Fps30",
+  "timecode_start": 0,
+  "tempo": {
+    "tempos": [
+      {
+        "tick": 0,
+        "bpm": 120.0
+      }
+    ],
+    "meters": [
+      {
+        "tick": 0,
+        "numerator": 4,
+        "denominator": 4
+      }
+    ]
+  },
+  "key_signatures": [],
+  "tracks": [
+    {
+      "id": 2,
+      "name": "GRASS_L1_Footsteppr_v1",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        110,
+        190,
+        95
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_grass_v1",
+          "clips": [
+            {
+              "id": 3,
+              "name": "bfxr_grass_v1",
+              "start": 0,
+              "length": 9966,
+              "content": {
+                "Audio": {
+                  "source": 1,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": 2.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "eq_7band",
+            "params": {
+              "high_mid_freq": 4000.0,
+              "high_mid_gain": 0.0,
+              "high_mid_q": 1.0,
+              "high_shelf_freq": 8000.0,
+              "high_shelf_gain": 0.0,
+              "high_shelf_q": 0.707,
+              "hpf_freq": 280.0,
+              "hpf_on": 1.0,
+              "hpf_slope": 1.0,
+              "input_gain": 0.0,
+              "low_mid_freq": 250.0,
+              "low_mid_gain": 0.0,
+              "low_mid_q": 1.0,
+              "low_shelf_freq": 100.0,
+              "low_shelf_gain": 0.0,
+              "low_shelf_q": 0.707,
+              "lpf_freq": 18000.0,
+              "lpf_on": 0.0,
+              "lpf_slope": 1.0,
+              "mid_freq": 1000.0,
+              "mid_gain": 0.0,
+              "mid_q": 1.0,
+              "output_gain": 0.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 5,
+      "name": "GRASS_L2_Rustler_Step",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        110,
+        190,
+        95
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_rustle_step",
+          "clips": [
+            {
+              "id": 6,
+              "name": "bfxr_rustle_step",
+              "start": 0,
+              "length": 6174,
+              "content": {
+                "Audio": {
+                  "source": 4,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": 1.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 8,
+      "name": "JUMP_L1_Rustler_Swoosh",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        110,
+        190,
+        95
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_rustle_jump",
+          "clips": [
+            {
+              "id": 9,
+              "name": "bfxr_rustle_jump",
+              "start": 1,
+              "length": 9261,
+              "content": {
+                "Audio": {
+                  "source": 7,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": 4.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "eq_7band",
+            "params": {
+              "high_mid_freq": 4000.0,
+              "high_mid_gain": 0.0,
+              "high_mid_q": 1.0,
+              "high_shelf_freq": 8000.0,
+              "high_shelf_gain": 0.0,
+              "high_shelf_q": 0.707,
+              "hpf_freq": 280.0,
+              "hpf_on": 1.0,
+              "hpf_slope": 1.0,
+              "input_gain": 0.0,
+              "low_mid_freq": 250.0,
+              "low_mid_gain": 0.0,
+              "low_mid_q": 1.0,
+              "low_shelf_freq": 100.0,
+              "low_shelf_gain": 0.0,
+              "low_shelf_q": 0.707,
+              "lpf_freq": 18000.0,
+              "lpf_on": 0.0,
+              "lpf_slope": 1.0,
+              "mid_freq": 1000.0,
+              "mid_gain": 0.0,
+              "mid_q": 1.0,
+              "output_gain": 0.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 11,
+      "name": "JUMP_L2_Grass_v3_Push",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        110,
+        190,
+        95
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_grass_v3",
+          "clips": [
+            {
+              "id": 12,
+              "name": "bfxr_grass_v3",
+              "start": 1,
+              "length": 9966,
+              "content": {
+                "Audio": {
+                  "source": 10,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": 2.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 14,
+      "name": "JUMP_L3_Bfxr_AiryLift",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        110,
+        190,
+        95
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_jump",
+          "clips": [
+            {
+              "id": 15,
+              "name": "bfxr_jump",
+              "start": 1,
+              "length": 2828,
+              "content": {
+                "Audio": {
+                  "source": 13,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -12.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 17,
+      "name": "BOOST_L1_Bfxr_FMSyn",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        245,
+        205,
+        90
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_head_boost_layer",
+          "clips": [
+            {
+              "id": 18,
+              "name": "bfxr_head_boost_layer",
+              "start": 2,
+              "length": 2790,
+              "content": {
+                "Audio": {
+                  "source": 16,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": 1.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 20,
+      "name": "BOOST_L2_ChipTone_Chime",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        245,
+        205,
+        90
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "raw_chime_high",
+          "clips": [
+            {
+              "id": 21,
+              "name": "raw_chime_high",
+              "start": 2,
+              "length": 10650,
+              "content": {
+                "Audio": {
+                  "source": 19,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -2.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 23,
+      "name": "LAND_L1_Dirt_Cushion",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        110,
+        190,
+        95
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_turf_cushion",
+          "clips": [
+            {
+              "id": 24,
+              "name": "bfxr_turf_cushion",
+              "start": 3,
+              "length": 18301,
+              "content": {
+                "Audio": {
+                  "source": 22,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -1.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 26,
+      "name": "LAND_L2_Rustler_Crush",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        110,
+        190,
+        95
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_rustle_land",
+          "clips": [
+            {
+              "id": 27,
+              "name": "bfxr_rustle_land",
+              "start": 3,
+              "length": 13230,
+              "content": {
+                "Audio": {
+                  "source": 25,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": 5.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "eq_7band",
+            "params": {
+              "high_mid_freq": 4000.0,
+              "high_mid_gain": 0.0,
+              "high_mid_q": 1.0,
+              "high_shelf_freq": 8000.0,
+              "high_shelf_gain": 0.0,
+              "high_shelf_q": 0.707,
+              "hpf_freq": 260.0,
+              "hpf_on": 1.0,
+              "hpf_slope": 1.0,
+              "input_gain": 0.0,
+              "low_mid_freq": 250.0,
+              "low_mid_gain": 0.0,
+              "low_mid_q": 1.0,
+              "low_shelf_freq": 100.0,
+              "low_shelf_gain": 0.0,
+              "low_shelf_q": 0.707,
+              "lpf_freq": 18000.0,
+              "lpf_on": 0.0,
+              "lpf_slope": 1.0,
+              "mid_freq": 1000.0,
+              "mid_gain": 0.0,
+              "mid_q": 1.0,
+              "output_gain": 0.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 29,
+      "name": "LAND_L3_Grass_v2",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        110,
+        190,
+        95
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_grass_v2",
+          "clips": [
+            {
+              "id": 30,
+              "name": "bfxr_grass_v2",
+              "start": 3,
+              "length": 12744,
+              "content": {
+                "Audio": {
+                  "source": 28,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": 3.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 32,
+      "name": "UI_Hover_Bfxr",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        85,
+        215,
+        235
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_ui_hover",
+          "clips": [
+            {
+              "id": 33,
+              "name": "bfxr_ui_hover",
+              "start": 4,
+              "length": 1754,
+              "content": {
+                "Audio": {
+                  "source": 31,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -7.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 35,
+      "name": "UI_Click_Bfxr",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        85,
+        215,
+        235
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_ui_click",
+          "clips": [
+            {
+              "id": 36,
+              "name": "bfxr_ui_click",
+              "start": 4,
+              "length": 1998,
+              "content": {
+                "Audio": {
+                  "source": 34,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -3.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 38,
+      "name": "BTN_Bfxr_Bitnoise",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        85,
+        215,
+        235
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_button_press",
+          "clips": [
+            {
+              "id": 39,
+              "name": "bfxr_button_press",
+              "start": 5,
+              "length": 3390,
+              "content": {
+                "Audio": {
+                  "source": 37,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -2.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 41,
+      "name": "GATE_Bfxr_Rumble",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        85,
+        215,
+        235
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_gate_rumble",
+          "clips": [
+            {
+              "id": 42,
+              "name": "bfxr_gate_rumble",
+              "start": 6,
+              "length": 22790,
+              "content": {
+                "Audio": {
+                  "source": 40,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -1.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "room_reverb",
+            "params": {
+              "damping": 6000.0,
+              "decay": 1.2,
+              "diffusion": 70.0,
+              "low_cut": 20.0,
+              "mix": 25.0,
+              "pre_delay": 10.0,
+              "size": 50.0,
+              "width": 100.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 44,
+      "name": "KEY_Bfxr_Powerup",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        245,
+        205,
+        90
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_key_pickup",
+          "clips": [
+            {
+              "id": 45,
+              "name": "bfxr_key_pickup",
+              "start": 7,
+              "length": 9540,
+              "content": {
+                "Audio": {
+                  "source": 43,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -2.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "room_reverb",
+            "params": {
+              "damping": 6000.0,
+              "decay": 1.2,
+              "diffusion": 70.0,
+              "low_cut": 20.0,
+              "mix": 25.0,
+              "pre_delay": 10.0,
+              "size": 50.0,
+              "width": 100.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 47,
+      "name": "REWIND_Bfxr_Sweep",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        175,
+        130,
+        245
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_rewind_sweep",
+          "clips": [
+            {
+              "id": 48,
+              "name": "bfxr_rewind_sweep",
+              "start": 8,
+              "length": 16550,
+              "content": {
+                "Audio": {
+                  "source": 46,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -2.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "room_reverb",
+            "params": {
+              "damping": 6000.0,
+              "decay": 1.2,
+              "diffusion": 70.0,
+              "low_cut": 20.0,
+              "mix": 25.0,
+              "pre_delay": 10.0,
+              "size": 50.0,
+              "width": 100.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 50,
+      "name": "CANNON_L1_Bfxr_Blast",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        245,
+        120,
+        85
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_cannon_fire",
+          "clips": [
+            {
+              "id": 51,
+              "name": "bfxr_cannon_fire",
+              "start": 9,
+              "length": 11580,
+              "content": {
+                "Audio": {
+                  "source": 49,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -1.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 53,
+      "name": "CANNON_L2_Bfxr_Thud",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        245,
+        120,
+        85
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_land",
+          "clips": [
+            {
+              "id": 54,
+              "name": "bfxr_land",
+              "start": 9,
+              "length": 4120,
+              "content": {
+                "Audio": {
+                  "source": 52,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -4.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 56,
+      "name": "WIN_L1_Bfxr_Arpeggio",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        245,
+        205,
+        90
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "bfxr_win_arpeggio",
+          "clips": [
+            {
+              "id": 57,
+              "name": "bfxr_win_arpeggio",
+              "start": 10,
+              "length": 19080,
+              "content": {
+                "Audio": {
+                  "source": 55,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -1.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "room_reverb",
+            "params": {
+              "damping": 6000.0,
+              "decay": 1.2,
+              "diffusion": 70.0,
+              "low_cut": 20.0,
+              "mix": 25.0,
+              "pre_delay": 10.0,
+              "size": 50.0,
+              "width": 100.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    },
+    {
+      "id": 59,
+      "name": "WIN_L2_ChipTone_Chord",
+      "kind": "Audio",
+      "format": "Mono",
+      "color": [
+        245,
+        205,
+        90
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "raw_win_chord",
+          "clips": [
+            {
+              "id": 60,
+              "name": "raw_win_chord",
+              "start": 10,
+              "length": 22998,
+              "content": {
+                "Audio": {
+                  "source": 58,
+                  "offset": 0
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": -2.0,
+        "pan": [
+          0.0
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": {
+          "Hardware": "In 1"
+        },
+        "output": "Main",
+        "inserts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "waveform",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": null,
+      "ticks_timebase": false,
+      "elastic": null,
+      "pinned": false
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "name": "bfxr_grass_v1",
+      "path": "Audio Files/bfxr_grass_v1.wav",
+      "channels": 1,
+      "frames": 9966,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 4,
+      "name": "bfxr_rustle_step",
+      "path": "Audio Files/bfxr_rustle_step.wav",
+      "channels": 1,
+      "frames": 6174,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 7,
+      "name": "bfxr_rustle_jump",
+      "path": "Audio Files/bfxr_rustle_jump.wav",
+      "channels": 1,
+      "frames": 9261,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 10,
+      "name": "bfxr_grass_v3",
+      "path": "Audio Files/bfxr_grass_v3.wav",
+      "channels": 1,
+      "frames": 9966,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 13,
+      "name": "bfxr_jump",
+      "path": "Audio Files/bfxr_jump.wav",
+      "channels": 1,
+      "frames": 2828,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 16,
+      "name": "bfxr_head_boost_layer",
+      "path": "Audio Files/bfxr_head_boost_layer.wav",
+      "channels": 1,
+      "frames": 2790,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 19,
+      "name": "raw_chime_high",
+      "path": "Audio Files/raw_chime_high.wav",
+      "channels": 1,
+      "frames": 10650,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 22,
+      "name": "bfxr_turf_cushion",
+      "path": "Audio Files/bfxr_turf_cushion.wav",
+      "channels": 1,
+      "frames": 18301,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 25,
+      "name": "bfxr_rustle_land",
+      "path": "Audio Files/bfxr_rustle_land.wav",
+      "channels": 1,
+      "frames": 13230,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 28,
+      "name": "bfxr_grass_v2",
+      "path": "Audio Files/bfxr_grass_v2.wav",
+      "channels": 1,
+      "frames": 12744,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 31,
+      "name": "bfxr_ui_hover",
+      "path": "Audio Files/bfxr_ui_hover.wav",
+      "channels": 1,
+      "frames": 1754,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 34,
+      "name": "bfxr_ui_click",
+      "path": "Audio Files/bfxr_ui_click.wav",
+      "channels": 1,
+      "frames": 1998,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 37,
+      "name": "bfxr_button_press",
+      "path": "Audio Files/bfxr_button_press.wav",
+      "channels": 1,
+      "frames": 3390,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 40,
+      "name": "bfxr_gate_rumble",
+      "path": "Audio Files/bfxr_gate_rumble.wav",
+      "channels": 1,
+      "frames": 22790,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 43,
+      "name": "bfxr_key_pickup",
+      "path": "Audio Files/bfxr_key_pickup.wav",
+      "channels": 1,
+      "frames": 9540,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 46,
+      "name": "bfxr_rewind_sweep",
+      "path": "Audio Files/bfxr_rewind_sweep.wav",
+      "channels": 1,
+      "frames": 16550,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 49,
+      "name": "bfxr_cannon_fire",
+      "path": "Audio Files/bfxr_cannon_fire.wav",
+      "channels": 1,
+      "frames": 11580,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 52,
+      "name": "bfxr_land",
+      "path": "Audio Files/bfxr_land.wav",
+      "channels": 1,
+      "frames": 4120,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 55,
+      "name": "bfxr_win_arpeggio",
+      "path": "Audio Files/bfxr_win_arpeggio.wav",
+      "channels": 1,
+      "frames": 19080,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    },
+    {
+      "id": 58,
+      "name": "raw_win_chord",
+      "path": "Audio Files/raw_win_chord.wav",
+      "channels": 1,
+      "frames": 22998,
+      "sample_rate": 44100,
+      "format": "Wav",
+      "time_reference": 0,
+      "unsaved": false
+    }
+  ],
+  "videos": [],
+  "busses": [],
+  "outputs": [
+    {
+      "name": "Out 1-2",
+      "first_channel": 0,
+      "format": "Stereo"
+    }
+  ],
+  "markers": [
+    {
+      "id": 61,
+      "number": 1,
+      "name": "01_Footstep_Grass",
+      "kind": "Marker",
+      "start": 0,
+      "end": 0,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 62,
+      "number": 2,
+      "name": "02_Jump_Grass",
+      "kind": "Marker",
+      "start": 1,
+      "end": 1,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 63,
+      "number": 3,
+      "name": "03_Head_Boost",
+      "kind": "Marker",
+      "start": 2,
+      "end": 2,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 64,
+      "number": 4,
+      "name": "04_Land_Grass",
+      "kind": "Marker",
+      "start": 3,
+      "end": 3,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 65,
+      "number": 5,
+      "name": "05_UI_Hover_Click",
+      "kind": "Marker",
+      "start": 4,
+      "end": 4,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 66,
+      "number": 6,
+      "name": "06_Button_Press",
+      "kind": "Marker",
+      "start": 5,
+      "end": 5,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 67,
+      "number": 7,
+      "name": "07_Gate_Open",
+      "kind": "Marker",
+      "start": 6,
+      "end": 6,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 68,
+      "number": 8,
+      "name": "08_Key_Time_Immune",
+      "kind": "Marker",
+      "start": 7,
+      "end": 7,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 69,
+      "number": 9,
+      "name": "09_Loop_Rewind",
+      "kind": "Marker",
+      "start": 8,
+      "end": 8,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 70,
+      "number": 10,
+      "name": "10_Cannon_Fire",
+      "kind": "Marker",
+      "start": 9,
+      "end": 9,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    },
+    {
+      "id": 71,
+      "number": 11,
+      "name": "11_Win_Portal",
+      "kind": "Marker",
+      "start": 10,
+      "end": 10,
+      "comments": "",
+      "color": null,
+      "ruler": 1,
+      "track": null
+    }
+  ],
+  "groups": [],
+  "auto_names": {},
+  "edit": {
+    "tool": "Smart",
+    "edit_mode": "Slip",
+    "selection": {
+      "start": 0,
+      "end": 0
+    },
+    "selected_tracks": [],
+    "selected_clips": [],
+    "selected_sources": [],
+    "playhead": 0,
+    "grid": {
+      "Note": {
+        "value": "Sixteenth",
+        "dotted": false,
+        "triplet": false
+      }
+    },
+    "nudge": {
+      "Seconds": 1.0
+    },
+    "grid_follow_main": false,
+    "nudge_follow_main": false,
+    "grid_clips_markers": false,
+    "grid_lines": true,
+    "main_counter": "MinSecs",
+    "sub_counter": "Samples",
+    "zoom": {
+      "samples_per_px": 1024.0,
+      "scroll": 0,
+      "waveform_zoom": 1.0,
+      "presets": [
+        64.0,
+        256.0,
+        1024.0,
+        4096.0,
+        16384.0
+      ]
+    },
+    "zoom_toggle": null,
+    "rulers": [
+      "bars_beats",
+      "min_secs",
+      "tempo",
+      "meter",
+      "markers"
+    ],
+    "link_timeline_edit": true,
+    "link_track_edit": false,
+    "insertion_follows_playback": false,
+    "loop_playback": false,
+    "pre_post_roll": false,
+    "pre_roll": 88200,
+    "post_roll": 88200,
+    "tab_to_transient": false,
+    "automation_follows_edit": true,
+    "markers_follow_edit": false,
+    "layered_editing": false,
+    "mirrored_midi": false,
+    "click": false,
+    "countoff": false,
+    "countoff_bars": 2,
+    "midi_merge": false,
+    "record_mode": "normal",
+    "loop_record": false,
+    "quickpunch": false,
+    "scrolling": "page",
+    "solo_mode": "sip",
+    "pre_fader_metering": false,
+    "delay_compensation": true,
+    "keyboard_focus": "commands",
+    "timeline_selection": {
+      "start": 0,
+      "end": 0
+    },
+    "flags": [
+      "io.none_is_no_input",
+      "view.clip.gain_line",
+      "view.clip.name",
+      "view.clip.overlap_shadows",
+      "view.marker.ruler_lines",
+      "waveform.peak"
+    ],
+    "values": {}
+  },
+  "next_id": 72,
+  "comments": "",
+  "midi_originals": {}
+}
